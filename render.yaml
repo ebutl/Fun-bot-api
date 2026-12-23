@@ -6,5 +6,4 @@ services:
     dockerContext: .
     plan: starter
     region: oregon
-    healthCheckPath: /
     autoDeploy: true
