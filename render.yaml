@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: autoshopify
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: starter          # free tier sleeps after 15min — starter stays warm
+    region: oregon
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 8080
