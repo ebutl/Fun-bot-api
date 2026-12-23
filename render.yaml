@@ -4,10 +4,7 @@ services:
     runtime: docker
     dockerfilePath: ./Dockerfile
     dockerContext: .
-    plan: starter          # free tier sleeps after 15min — starter stays warm
+    plan: starter
     region: oregon
-    healthCheckPath: /healthz
+    healthCheckPath: /
     autoDeploy: true
-    envVars:
-      - key: PORT
-        value: 8080
